@@ -1,0 +1,16 @@
+=== python3 -I -B verify_pc12656.py ===
+PASS  2000 scalar coercivity, constant mode and geometric cases
+PASS  n=2, dimension=8, C^2=72/17, all leading minors and 40 fields
+PASS  n=3, dimension=27, C^2=15/14, all leading minors and 40 fields
+PASS  n=4, dimension=64, C^2=9232/19305, all leading minors and 40 fields
+PASS  n=5, dimension=125, C^2=3505/13004, all leading minors and 40 fields
+PASS  missing gap, vanishing mean, asymmetric kernel and two matrix controls
+Finite diagnostics only. No continuum limit or uniqueness claim is tested.
+
+=== sh check_lean.sh ===
+'SinhGordon.dyadicTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinhGordon.reactionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinhGordon.schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinhGordon.constantMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinhGordon.jointCoercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
